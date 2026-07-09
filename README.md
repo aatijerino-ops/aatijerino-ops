@@ -35,6 +35,7 @@ I'm in the early stages of building a few things here: small AI-powered tools th
 Outside of this, I write and speak about psychological safety in the workplace through my Safety in Practice framework, and I volunteer as a training and instructional design lead for a nonprofit. I'm always glad to connect with others thinking about coaching, facilitation, or how AI is reshaping people development.
 
 
+
 More to come as this space grows - feel free to reach out if anything resonates or are working on something similar. 
 
 Thanks for following along! 
